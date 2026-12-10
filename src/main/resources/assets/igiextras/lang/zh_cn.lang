@@ -1,0 +1,13 @@
+# InGameInfoXML Extras —— tag 列表条目
+# 分类：extras（原版没有，由本文件定义）
+# 说明键沿用 InGameInfoXML 的格式：ingameinfoxml.tag.<名字>.desc
+# 注意：这里的颜色码用 §（不是 XML 里的 $e）——列表说明走 I18n 直接绘制，不经过 $ 转换
+
+ingameinfoxml.tag.category.extras.name=IGI 拓展
+
+ingameinfoxml.tag.hideif.desc=若变量为§e真§r则隐藏内容
+ingameinfoxml.tag.showif.desc=若变量为§e真§r则显示内容
+ingameinfoxml.tag.inchat.desc=聊天界面是否打开
+ingameinfoxml.tag.ingui.desc=任意界面是否打开
+ingameinfoxml.tag.lengthof.desc=内容的字符数
+ingameinfoxml.tag.trim.desc=将内容裁剪到某一长度

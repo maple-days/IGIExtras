@@ -1,0 +1,13 @@
+# InGameInfoXML Extras —— tag list entries
+# Category "extras" is defined here
+# Description keys follow InGameInfoXML's own format: ingameinfoxml.tag.<name>.desc
+# Colour codes use § here (not the $e syntax of the XML) because the list is drawn from I18n directly
+
+ingameinfoxml.tag.category.extras.name=IGI Extras
+
+ingameinfoxml.tag.hideif.desc=Hides the content when the variable is §etrue§r
+ingameinfoxml.tag.showif.desc=Shows the content when the variable is §etrue§r
+ingameinfoxml.tag.inchat.desc=Whether the chat screen is open
+ingameinfoxml.tag.ingui.desc=Whether any GUI screen is open
+ingameinfoxml.tag.lengthof.desc=Character count of the content
+ingameinfoxml.tag.trim.desc=Cuts the content to a given length
